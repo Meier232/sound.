@@ -1,0 +1,1 @@
+{"name":"sound","short_name":"sound","description":"Make beats with a step sequencer, synth and samples. Works offline.","start_url":"./","scope":"./","display":"standalone","orientation":"any","background_color":"#121214","theme_color":"#121214","categories":["music"],"icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
